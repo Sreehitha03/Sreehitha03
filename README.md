@@ -4,7 +4,7 @@
 ---
 
 #### 🌟 About Me  
-- Passionate about **Web Development**, **Data Analytics**, and exploring **cutting-edge technologies**
+- Passionate about **Web Development**, **AI/ML**, and exploring **cutting-edge technologies**
 - Currently learning **Data Structures & Algorithms** to build a strong foundation in problem-solving
 - I love building **innovative web applications** that showcase both functionality and design
 - Open to collaboration on **tech projects**, especially ones that combine **creativity and impact**

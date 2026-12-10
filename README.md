@@ -13,6 +13,8 @@ I build scalable backend services, explore database internals, and enjoy solving
 - Solved 650+ Data Structures and Algorithms problems.
 - Outside of engineering, I enjoy photography and watching the sky.
 
+---
+
 ### Tech Stack
 
 **Languages**

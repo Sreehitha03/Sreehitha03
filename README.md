@@ -13,15 +13,6 @@ I build scalable backend services, explore database internals, and enjoy solving
 - Solved 650+ Data Structures and Algorithms problems.
 - Outside of engineering, I enjoy photography and watching the sky.
 
----
-
-### What I'm Building
-
-- **TinyDB** — A database engine built from scratch, exploring B+ Tree indexing, buffer pool management, MVCC, transaction management, and an interactive database studio.
-- **Distributed Workflow Engine** — A fault-tolerant DAG-based workflow orchestrator with parallel task scheduling, dependency resolution, retries, and crash recovery.
-
----
-
 ### Tech Stack
 
 **Languages**
